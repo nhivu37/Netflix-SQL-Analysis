@@ -40,6 +40,6 @@ The queries progress from basic filtering and aggregation up through more advanc
 - Content additions to the platform peaked around 2019–2020 before slowing down.
 - A meaningful share of rows are missing director and cast data, which matters for any downstream analysis that groups by those fields.
   
- ## Hoy to run
+ ## How to run
 1. Import netflix_titles.csv into a MySQL table named netflix_titles (see the column notes at the top of the .sql file — cast is a reserved word in MySQL, so that column is renamed to cast_members).
 2. Run the queries in netflix_portfolio_queries.sql in order, or pick individual ones — each is commented with what it does and why.
